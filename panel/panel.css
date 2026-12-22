@@ -112,7 +112,7 @@ input[type='checkbox'] { width: 15px; height: 15px; margin: 2px 0 0; accent-colo
 .split > * { min-height: 0; }
 .split > nav { border-right: 1px solid var(--line); }
 .split > main > .empty { margin: auto; }
-.split > main .pad > *, .split > main .env { max-width: 760px; }
+.split > main .pad > :not(.savebar), .split > main .env { max-width: 760px; }
 
 /* Resource list */
 .tools { display: grid; gap: 10px; padding: 12px 14px; }

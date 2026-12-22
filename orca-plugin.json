@@ -1,9 +1,17 @@
 {
   "manifestVersion": 2,
   "id": "coolify",
-  "name": "Coolify",
+  "name": "Panel for Coolify",
   "version": "0.4.0",
-  "description": "Run Coolify from Orca's sidebar: create projects, apps, databases and services, deploy them, follow logs, and manage variables, settings and backups.",
+  "description": "Deploy and manage your Coolify apps, services and databases from Orca: live logs, projects, variables, images and backups. Unofficial.",
+  "author": {
+    "name": "Donny Gies",
+    "url": "https://github.com/Dgies1"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Dgies1/orca-coolify",
+  "homepage": "https://github.com/Dgies1/orca-coolify#readme",
+  "icon": "assets/icon.png",
   "engines": {
     "orca": ">=1.4.291"
   },
@@ -39,6 +47,32 @@
     },
     {
       "kind": "workspace:read"
+    }
+  ],
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Panel for Coolify: a list of apps and databases with their status beside a project's environments."
+  },
+  "screenshots": [
+    {
+      "path": "assets/logs.png",
+      "alt": "Resources grouped by project on the left and the live log of a storefront app on the right.",
+      "caption": "Follow live logs beside your whole fleet."
+    },
+    {
+      "path": "assets/project.png",
+      "alt": "A project page listing the resources in its production and staging environments.",
+      "caption": "Create projects and environments, and edit what is in them."
+    },
+    {
+      "path": "assets/compose.png",
+      "alt": "A service's image fields above its compose file, with buttons to save or save and restart.",
+      "caption": "Change a service's images without leaving Orca."
+    },
+    {
+      "path": "assets/create.png",
+      "alt": "The form for creating an app from a public Git repository.",
+      "caption": "Create apps, databases and services."
     }
   ]
 }

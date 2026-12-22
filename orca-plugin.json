@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 2,
+  "id": "coolify",
+  "name": "Coolify",
+  "version": "0.4.0",
+  "description": "Run Coolify from Orca's sidebar: create projects, apps, databases and services, deploy them, follow logs, and manage variables, settings and backups.",
+  "engines": {
+    "orca": ">=1.4.291"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "coolify",
+        "title": "Coolify",
+        "icon": "cloud",
+        "entry": "panel/index.html",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "window",
+        "title": "Coolify",
+        "filenames": [
+          "Coolify"
+        ],
+        "frame": "isolated",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "secrets:own"
+    },
+    {
+      "kind": "workspace:read"
+    }
+  ]
+}

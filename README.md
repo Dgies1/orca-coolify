@@ -1,4 +1,4 @@
-# Panel for Coolify
+# Coolify for Orca
 
 Run your [Coolify](https://coolify.io) instance, self-hosted or Cloud, from
 [Orca](https://www.onorca.dev). Deploy, read logs and change settings in the sidebar, or in a
@@ -23,7 +23,7 @@ Anything that takes a resource offline or deletes it asks first.
 ## Install
 
 You need Orca 1.4.291 or later. In Orca, open Settings → Plugins and search the community plugins
-for **Panel for Coolify**, or run:
+for **Coolify for Orca**, or run:
 
 ```sh
 orca plugin install Dgies1/orca-coolify

@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "coolify",
-  "name": "Panel for Coolify",
-  "version": "0.4.0",
+  "name": "Coolify for Orca",
+  "version": "0.4.1",
   "description": "Deploy and manage your Coolify apps, services and databases from Orca: live logs, projects, variables, images and backups. Unofficial.",
   "author": {
     "name": "Donny Gies",
@@ -51,7 +51,7 @@
   ],
   "cover": {
     "path": "assets/cover.png",
-    "alt": "Panel for Coolify: a list of apps and databases with their status beside a project's environments."
+    "alt": "Coolify for Orca: a list of apps and databases with their status beside a project's environments."
   },
   "screenshots": [
     {
